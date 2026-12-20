@@ -1,4 +1,4 @@
-"""Not Recognized: The classic umbrella failure is reframed as a deliberate disguise: flipping inside out becomes loyalty, not weather damage."""
+"""Not Recognized: The classic umbrella failure is reframed as a deliberate disguise: flipping inside out becomes loyalty, not weather damage. This script validates the entry length and writes it to /output/entry.txt."""
 
 import os
 
